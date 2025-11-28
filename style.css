@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    color:rosybrown;
+    margin: 0;
+    padding: 0;
+background-color: lightcyan;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+.biodata-card {
+    width: 90%;
+    max-width: 500px;
+    background-color: lemonchiffon;
+    padding: 30px;
+    border-radius: 12px;
+    box box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.foto-container {
+    margin-bottom: 20px;
+}
+
+.foto-profil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #4CAF50;
+}
+
+h2 {
+    color: beige;
+    border-bottom: 2px solid #ddd;
+    padding bottom: 10px;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    text-align: left;
+    border-collapse: collapse;
+}
+
+table th{
+    width: 35%;
+    padding: 8px 0;
+    font-weight: 600;
+}
+
+table td{
+    padding: 8px 0;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: peachpuff;
+}
+
+h3 {
+    color: aliceblue;
+    margin-top: 0;
+}
+
+.deskripsi-singkat p {
+       text-align: justify;
+       font-style: italic;
+       color: floralwhite;
+}
+    
+    
